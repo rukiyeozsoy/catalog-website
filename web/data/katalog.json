@@ -1,0 +1,1923 @@
+{
+ "ayarlar": {
+  "telefon": "+90 537 873 19 77",
+  "eposta": "ozsoy.rukiye@gmail.com",
+  "adres": "Necip Fazıl, Antalya Cd. No:132, 34925 Sultanbeyli/İstanbul",
+  "instagram": "ozsoymermer",
+  "hakkimizda": "Özsoy Mermer olarak 2004 yılında İstanbul’da faaliyete geçtik. Hedefimiz, mutfak ve banyolarınızı hayalinizdeki tezgahlarla en kısa sürede kullanılır kılmak.\n\nİstanbul içinde veya dışında her türlü soru ve öneriniz için hizmetinize hazırız."
+ },
+ "markalar": [
+  {
+   "slug": "belenco",
+   "ad": "Belenco"
+  },
+  {
+   "slug": "calisco",
+   "ad": "Calisco"
+  },
+  {
+   "slug": "cimstone",
+   "ad": "Çimstone"
+  },
+  {
+   "slug": "coante",
+   "ad": "Coante"
+  },
+  {
+   "slug": "granit",
+   "ad": "Granit"
+  }
+ ],
+ "taslar": [
+  {
+   "id": "belenco-4043-aizano",
+   "marka": "belenco",
+   "kod": "4043",
+   "ad": "Aizano",
+   "gorsel": "/taslar/belenco/aizano.webp",
+   "ton": "gri",
+   "renk": "#3d3b39",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4043-aizano-seta",
+   "marka": "belenco",
+   "kod": "4043",
+   "ad": "Aizano Seta",
+   "gorsel": "/taslar/belenco/aizano-seta.webp",
+   "ton": "gri",
+   "renk": "#3d3c39",
+   "aktif": true
+  },
+  {
+   "id": "belenco-9113-alinda",
+   "marka": "belenco",
+   "kod": "9113",
+   "ad": "Alinda",
+   "gorsel": "/taslar/belenco/alinda.webp",
+   "ton": "beyaz",
+   "renk": "#dadad9",
+   "aktif": true
+  },
+  {
+   "id": "belenco-1124-amalfi",
+   "marka": "belenco",
+   "kod": "1124",
+   "ad": "Amalfi",
+   "gorsel": "/taslar/belenco/amalfi.webp",
+   "ton": "beyaz",
+   "renk": "#e6e6e6",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8113-anemon",
+   "marka": "belenco",
+   "kod": "8113",
+   "ad": "Anemon",
+   "gorsel": "/taslar/belenco/anemon.webp",
+   "ton": "gri",
+   "renk": "#ccc7c4",
+   "aktif": true
+  },
+  {
+   "id": "belenco-2110-angel-white",
+   "marka": "belenco",
+   "kod": "2110",
+   "ad": "Angel White",
+   "gorsel": "/taslar/belenco/angel-white.webp",
+   "ton": "beyaz",
+   "renk": "#f7f7f7",
+   "aktif": true
+  },
+  {
+   "id": "belenco-7227-armilla",
+   "marka": "belenco",
+   "kod": "7227",
+   "ad": "Armilla",
+   "gorsel": "/taslar/belenco/armilla.webp",
+   "ton": "beyaz",
+   "renk": "#ececec",
+   "aktif": true
+  },
+  {
+   "id": "belenco-6229-aspendos",
+   "marka": "belenco",
+   "kod": "6229",
+   "ad": "Aspendos",
+   "gorsel": "/taslar/belenco/aspendos.webp",
+   "ton": "beyaz",
+   "renk": "#f6f6f6",
+   "aktif": true
+  },
+  {
+   "id": "belenco-2218-aurico",
+   "marka": "belenco",
+   "kod": "2218",
+   "ad": "Aurico",
+   "gorsel": "/taslar/belenco/aurico.webp",
+   "ton": "beyaz",
+   "renk": "#e8e7e5",
+   "aktif": true
+  },
+  {
+   "id": "belenco-2254-aurora",
+   "marka": "belenco",
+   "kod": "2254",
+   "ad": "Aurora",
+   "gorsel": "/taslar/belenco/aurora.webp",
+   "ton": "beyaz",
+   "renk": "#ecebe9",
+   "aktif": true
+  },
+  {
+   "id": "belenco-6114-belluno",
+   "marka": "belenco",
+   "kod": "6114",
+   "ad": "Belluno",
+   "gorsel": "/taslar/belenco/belluno.webp",
+   "ton": "beyaz",
+   "renk": "#e2dddd",
+   "aktif": true
+  },
+  {
+   "id": "belenco-6114-belluno-soft-touch",
+   "marka": "belenco",
+   "kod": "6114",
+   "ad": "Belluno Soft Touch",
+   "gorsel": "/taslar/belenco/belluno-soft-touch.webp",
+   "ton": "beyaz",
+   "renk": "#e2dddd",
+   "aktif": true
+  },
+  {
+   "id": "belenco-3333-boletus",
+   "marka": "belenco",
+   "kod": "3333",
+   "ad": "Boletus",
+   "gorsel": "/taslar/belenco/boletus.webp",
+   "ton": "bej",
+   "renk": "#b6a28b",
+   "aktif": true
+  },
+  {
+   "id": "belenco-3333-boletus-seta",
+   "marka": "belenco",
+   "kod": "3333",
+   "ad": "Boletus Seta",
+   "gorsel": "/taslar/belenco/boletus-seta.webp",
+   "ton": "bej",
+   "renk": "#d6c7ac",
+   "aktif": true
+  },
+  {
+   "id": "belenco-7119-calacatta-venatino",
+   "marka": "belenco",
+   "kod": "7119",
+   "ad": "Calacatta Venatino",
+   "gorsel": "/taslar/belenco/calacatta-venatino.webp",
+   "ton": "beyaz",
+   "renk": "#f2f2f2",
+   "aktif": true
+  },
+  {
+   "id": "belenco-9119-calacatta-veneto",
+   "marka": "belenco",
+   "kod": "9119",
+   "ad": "Calacatta Veneto",
+   "gorsel": "/taslar/belenco/calacatta-veneto.webp",
+   "ton": "beyaz",
+   "renk": "#dcdbd9",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8119-calacatta-verona",
+   "marka": "belenco",
+   "kod": "8119",
+   "ad": "Calacatta Verona",
+   "gorsel": "/taslar/belenco/calacatta-verona.webp",
+   "ton": "beyaz",
+   "renk": "#f4f3f1",
+   "aktif": true
+  },
+  {
+   "id": "belenco-1219-calacatta-victory",
+   "marka": "belenco",
+   "kod": "1219",
+   "ad": "Calacatta Victory",
+   "gorsel": "/taslar/belenco/calacatta-victory.webp",
+   "ton": "beyaz",
+   "renk": "#f6f6f6",
+   "aktif": true
+  },
+  {
+   "id": "belenco-5114-carola",
+   "marka": "belenco",
+   "kod": "5114",
+   "ad": "Carola",
+   "gorsel": "/taslar/belenco/carola.webp",
+   "ton": "beyaz",
+   "renk": "#eeeeeb",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8123-carrara-luca",
+   "marka": "belenco",
+   "kod": "8123",
+   "ad": "Carrara Luca",
+   "gorsel": "/taslar/belenco/carrara-luco.webp",
+   "ton": "beyaz",
+   "renk": "#ececec",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4458-charka-beige",
+   "marka": "belenco",
+   "kod": "4458",
+   "ad": "Charka Beige",
+   "gorsel": "/taslar/belenco/charka-beige.webp",
+   "ton": "bej",
+   "renk": "#ddcdbc",
+   "aktif": true
+  },
+  {
+   "id": "belenco-2530-charmy",
+   "marka": "belenco",
+   "kod": "2530",
+   "ad": "Charmy",
+   "gorsel": "/taslar/belenco/charmy.webp",
+   "ton": "siyah",
+   "renk": "#181715",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8250-columbia-gray",
+   "marka": "belenco",
+   "kod": "8250",
+   "ad": "Columbia Gray",
+   "gorsel": "/taslar/belenco/columbia-gray.webp",
+   "ton": "gri",
+   "renk": "#a1a1a1",
+   "aktif": true
+  },
+  {
+   "id": "belenco-3113-daphne-crack",
+   "marka": "belenco",
+   "kod": "3113",
+   "ad": "Daphne Crack",
+   "gorsel": "/taslar/belenco/daphne-crack.webp",
+   "ton": "beyaz",
+   "renk": "#e9e8e6",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4110-diamond-white",
+   "marka": "belenco",
+   "kod": "4110",
+   "ad": "Diamond White",
+   "gorsel": "/taslar/belenco/diamond-white.webp",
+   "ton": "beyaz",
+   "renk": "#f8f7f5",
+   "aktif": true
+  },
+  {
+   "id": "belenco-5250-elixir-white",
+   "marka": "belenco",
+   "kod": "5250",
+   "ad": "Elixir White",
+   "gorsel": "/taslar/belenco/elixir-white.webp",
+   "ton": "beyaz",
+   "renk": "#e8e8e4",
+   "aktif": true
+  },
+  {
+   "id": "belenco-3152-ellsworth-ice",
+   "marka": "belenco",
+   "kod": "3152",
+   "ad": "Ellsworth Ice",
+   "gorsel": "/taslar/belenco/ellsworth-ice.webp",
+   "ton": "beyaz",
+   "renk": "#f3f3f3",
+   "aktif": true
+  },
+  {
+   "id": "belenco-6139-everest-white",
+   "marka": "belenco",
+   "kod": "6139",
+   "ad": "Everest White",
+   "gorsel": "/taslar/belenco/everest-white.webp",
+   "ton": "beyaz",
+   "renk": "#f3f3f3",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4227-fairy-white",
+   "marka": "belenco",
+   "kod": "4227",
+   "ad": "Fairy White",
+   "gorsel": "/taslar/belenco/fairy-white.webp",
+   "ton": "beyaz",
+   "renk": "#e9e8e6",
+   "aktif": true
+  },
+  {
+   "id": "belenco-5050-forza-fume",
+   "marka": "belenco",
+   "kod": "5050",
+   "ad": "Forza Füme",
+   "gorsel": "/taslar/belenco/forza-fume.webp",
+   "ton": "siyah",
+   "renk": "#2f2f2f",
+   "aktif": true
+  },
+  {
+   "id": "belenco-5751-gala-black",
+   "marka": "belenco",
+   "kod": "5751",
+   "ad": "Gala Black",
+   "gorsel": "/taslar/belenco/gala-black.webp",
+   "ton": "siyah",
+   "renk": "#171612",
+   "aktif": true
+  },
+  {
+   "id": "belenco-3221-halo",
+   "marka": "belenco",
+   "kod": "3221",
+   "ad": "Halo",
+   "gorsel": "/taslar/belenco/halo.webp",
+   "ton": "beyaz",
+   "renk": "#f1f1ee",
+   "aktif": true
+  },
+  {
+   "id": "belenco-1110-iceberg",
+   "marka": "belenco",
+   "kod": "1110",
+   "ad": "Iceberg",
+   "gorsel": "/taslar/belenco/iceberg.webp",
+   "ton": "beyaz",
+   "renk": "#e2e2e2",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8224-interstellar",
+   "marka": "belenco",
+   "kod": "8224",
+   "ad": "Interstellar",
+   "gorsel": "/taslar/belenco/interstellar.webp",
+   "ton": "beyaz",
+   "renk": "#f2f2f0",
+   "aktif": true
+  },
+  {
+   "id": "belenco-5139-juliet-white",
+   "marka": "belenco",
+   "kod": "5139",
+   "ad": "Juliet White",
+   "gorsel": "/taslar/belenco/juliet-white.webp",
+   "ton": "beyaz",
+   "renk": "#f0efeb",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4123-kashmera-white",
+   "marka": "belenco",
+   "kod": "4123",
+   "ad": "Kashmera White",
+   "gorsel": "/taslar/belenco/kashmera-white.webp",
+   "ton": "beyaz",
+   "renk": "#dfddde",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4262-kristella-white",
+   "marka": "belenco",
+   "kod": "4262",
+   "ad": "Kristella White",
+   "gorsel": "/taslar/belenco/kristella-white.webp",
+   "ton": "beyaz",
+   "renk": "#e2e2e3",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4524-la-luna",
+   "marka": "belenco",
+   "kod": "4524",
+   "ad": "La Luna",
+   "gorsel": "/taslar/belenco/la-luna.webp",
+   "ton": "gri",
+   "renk": "#cacaca",
+   "aktif": true
+  },
+  {
+   "id": "belenco-9219-marquina-tierra",
+   "marka": "belenco",
+   "kod": "9219",
+   "ad": "Marquina Tierra",
+   "gorsel": "/taslar/belenco/marquina-tierra.webp",
+   "ton": "siyah",
+   "renk": "#0d0d0d",
+   "aktif": true
+  },
+  {
+   "id": "belenco-7537-metropol-grey",
+   "marka": "belenco",
+   "kod": "7537",
+   "ad": "Metropol Grey",
+   "gorsel": "/taslar/belenco/metropol-grey.webp",
+   "ton": "siyah",
+   "renk": "#2e2823",
+   "aktif": true
+  },
+  {
+   "id": "belenco-7537-metropol-grey-seta",
+   "marka": "belenco",
+   "kod": "7537",
+   "ad": "Metropol Grey Seta",
+   "gorsel": "/taslar/belenco/metropol-grey-seta.webp",
+   "ton": "siyah",
+   "renk": "#2e2823",
+   "aktif": true
+  },
+  {
+   "id": "belenco-5113-minta",
+   "marka": "belenco",
+   "kod": "5113",
+   "ad": "Minta",
+   "gorsel": "/taslar/belenco/minta.webp",
+   "ton": "beyaz",
+   "renk": "#f5f5f5",
+   "aktif": true
+  },
+  {
+   "id": "belenco-5329-mocca-mousse",
+   "marka": "belenco",
+   "kod": "5329",
+   "ad": "Mocca Mousse",
+   "gorsel": "/taslar/belenco/mocca-mousse.webp",
+   "ton": "bej",
+   "renk": "#b19980",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8262-mont-blanc-snow",
+   "marka": "belenco",
+   "kod": "8262",
+   "ad": "Mont Blanc Snow",
+   "gorsel": "/taslar/belenco/mont-black-snow.webp",
+   "ton": "beyaz",
+   "renk": "#f3f3f3",
+   "aktif": true
+  },
+  {
+   "id": "belenco-2262-mont-clair-snow",
+   "marka": "belenco",
+   "kod": "2262",
+   "ad": "Mont Clair Snow",
+   "gorsel": "/taslar/belenco/mont-clair-snow.webp",
+   "ton": "beyaz",
+   "renk": "#f3f3f3",
+   "aktif": true
+  },
+  {
+   "id": "belenco-7543-montana",
+   "marka": "belenco",
+   "kod": "7543",
+   "ad": "Montana",
+   "gorsel": "/taslar/belenco/montana.webp",
+   "ton": "gri",
+   "renk": "#a69f99",
+   "aktif": true
+  },
+  {
+   "id": "belenco-3618-olympos",
+   "marka": "belenco",
+   "kod": "3618",
+   "ad": "Olympos",
+   "gorsel": "/taslar/belenco/olympos.webp",
+   "ton": "beyaz",
+   "renk": "#eae6e1",
+   "aktif": true
+  },
+  {
+   "id": "belenco-7220-pantheon",
+   "marka": "belenco",
+   "kod": "7220",
+   "ad": "Pantheon",
+   "gorsel": "/taslar/belenco/pantheon.webp",
+   "ton": "beyaz",
+   "renk": "#efeeef",
+   "aktif": true
+  },
+  {
+   "id": "belenco-3555-parma",
+   "marka": "belenco",
+   "kod": "3555",
+   "ad": "Parma",
+   "gorsel": "/taslar/belenco/parma.webp",
+   "ton": "gri",
+   "renk": "#b7afab",
+   "aktif": true
+  },
+  {
+   "id": "belenco-1123-perla",
+   "marka": "belenco",
+   "kod": "1123",
+   "ad": "Perla",
+   "gorsel": "/taslar/belenco/perla.webp",
+   "ton": "beyaz",
+   "renk": "#e6e5e5",
+   "aktif": true
+  },
+  {
+   "id": "belenco-1127-pixie-wings",
+   "marka": "belenco",
+   "kod": "1127",
+   "ad": "Pixie Wings",
+   "gorsel": "/taslar/belenco/pixie-wings.webp",
+   "ton": "gri",
+   "renk": "#bfbdbb",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4532-pristine",
+   "marka": "belenco",
+   "kod": "4532",
+   "ad": "Pristine",
+   "gorsel": "/taslar/belenco/pristine.webp",
+   "ton": "beyaz",
+   "renk": "#e5e2dd",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4217-rapture",
+   "marka": "belenco",
+   "kod": "4217",
+   "ad": "Rapture",
+   "gorsel": "/taslar/belenco/rapture.webp",
+   "ton": "beyaz",
+   "renk": "#e3e3df",
+   "aktif": true
+  },
+  {
+   "id": "belenco-2849-retro",
+   "marka": "belenco",
+   "kod": "2849",
+   "ad": "Retro",
+   "gorsel": "/taslar/belenco/retro.webp",
+   "ton": "siyah",
+   "renk": "#302b28",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4444-sahara-beige",
+   "marka": "belenco",
+   "kod": "4444",
+   "ad": "Sahara Beige",
+   "gorsel": "/taslar/belenco/sahara-beige.webp",
+   "ton": "bej",
+   "renk": "#e7dfd5",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8727-spa-black",
+   "marka": "belenco",
+   "kod": "8727",
+   "ad": "Spa Black",
+   "gorsel": "/taslar/belenco/spa-black.webp",
+   "ton": "siyah",
+   "renk": "#070707",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8727-spa-black-seta",
+   "marka": "belenco",
+   "kod": "8727",
+   "ad": "Spa Black Seta",
+   "gorsel": "/taslar/belenco/spa-black-seta.webp",
+   "ton": "siyah",
+   "renk": "#30302e",
+   "aktif": true
+  },
+  {
+   "id": "belenco-6523-starlight",
+   "marka": "belenco",
+   "kod": "6523",
+   "ad": "Starlight",
+   "gorsel": "/taslar/belenco/starlight.webp",
+   "ton": "beyaz",
+   "renk": "#cfcecd",
+   "aktif": true
+  },
+  {
+   "id": "belenco-5219-statuario-crux",
+   "marka": "belenco",
+   "kod": "5219",
+   "ad": "Statuario Crux",
+   "gorsel": "/taslar/belenco/statuario-crux.webp",
+   "ton": "beyaz",
+   "renk": "#e5e5e6",
+   "aktif": true
+  },
+  {
+   "id": "belenco-2214-teos",
+   "marka": "belenco",
+   "kod": "2214",
+   "ad": "Teos",
+   "gorsel": "/taslar/belenco/teos.webp",
+   "ton": "beyaz",
+   "renk": "#cfcfce",
+   "aktif": true
+  },
+  {
+   "id": "belenco-2214-teos-seta",
+   "marka": "belenco",
+   "kod": "2214",
+   "ad": "Teos Seta",
+   "gorsel": "/taslar/belenco/teos-seta.webp",
+   "ton": "gri",
+   "renk": "#c1c4d2",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4535-terre-grey",
+   "marka": "belenco",
+   "kod": "4535",
+   "ad": "Terre Grey",
+   "gorsel": "/taslar/belenco/terre-grey.webp",
+   "ton": "bej",
+   "renk": "#98887a",
+   "aktif": true
+  },
+  {
+   "id": "belenco-4212-vega",
+   "marka": "belenco",
+   "kod": "4212",
+   "ad": "Vega",
+   "gorsel": "/taslar/belenco/vega.webp",
+   "ton": "beyaz",
+   "renk": "#eeedec",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8765-volcano-black",
+   "marka": "belenco",
+   "kod": "8765",
+   "ad": "Volcano Black",
+   "gorsel": "/taslar/belenco/volcano-black.webp",
+   "ton": "gri",
+   "renk": "#3d3d3b",
+   "aktif": true
+  },
+  {
+   "id": "belenco-8765-volcano-black-seta",
+   "marka": "belenco",
+   "kod": "8765",
+   "ad": "Volcano Black Seta",
+   "gorsel": "/taslar/belenco/volcano-seta.webp",
+   "ton": "siyah",
+   "renk": "#110f0e",
+   "aktif": true
+  },
+  {
+   "id": "calisco-2210-sadira",
+   "marka": "calisco",
+   "kod": "2210",
+   "ad": "Sadira",
+   "gorsel": "/taslar/calisco/sadira.webp",
+   "ton": "siyah",
+   "renk": "#0a0a0a",
+   "aktif": true
+  },
+  {
+   "id": "calisco-2103-sima",
+   "marka": "calisco",
+   "kod": "2103",
+   "ad": "Sima",
+   "gorsel": "/taslar/calisco/sima.webp",
+   "ton": "gri",
+   "renk": "#878787",
+   "aktif": true
+  },
+  {
+   "id": "calisco-2209-rugiada",
+   "marka": "calisco",
+   "kod": "2209",
+   "ad": "Rugiada",
+   "gorsel": "/taslar/calisco/rugiada.webp",
+   "ton": "siyah",
+   "renk": "#181818",
+   "aktif": true
+  },
+  {
+   "id": "calisco-2001-cordelia",
+   "marka": "calisco",
+   "kod": "2001",
+   "ad": "Cordelia",
+   "gorsel": "/taslar/calisco/cordelia.webp",
+   "ton": "beyaz",
+   "renk": "#cbd1d8",
+   "aktif": true
+  },
+  {
+   "id": "calisco-2101-admira",
+   "marka": "calisco",
+   "kod": "2101",
+   "ad": "Admira",
+   "gorsel": "/taslar/calisco/admira.webp",
+   "ton": "gri",
+   "renk": "#babdc1",
+   "aktif": true
+  },
+  {
+   "id": "calisco-2102-visendra",
+   "marka": "calisco",
+   "kod": "2102",
+   "ad": "Visendra",
+   "gorsel": "/taslar/calisco/visendra.webp",
+   "ton": "bej",
+   "renk": "#c0bbb0",
+   "aktif": true
+  },
+  {
+   "id": "calisco-3201-mivera",
+   "marka": "calisco",
+   "kod": "3201",
+   "ad": "Mivera",
+   "gorsel": "/taslar/calisco/mivera.webp",
+   "ton": "siyah",
+   "renk": "#2b241f",
+   "aktif": true
+  },
+  {
+   "id": "calisco-2005-caramela",
+   "marka": "calisco",
+   "kod": "2005",
+   "ad": "Caramela",
+   "gorsel": "/taslar/calisco/caramela.webp",
+   "ton": "kahve",
+   "renk": "#867c6d",
+   "aktif": true
+  },
+  {
+   "id": "calisco-3001-aymina",
+   "marka": "calisco",
+   "kod": "3001",
+   "ad": "Aymina",
+   "gorsel": "/taslar/calisco/aymina.webp",
+   "ton": "beyaz",
+   "renk": "#eeeff1",
+   "aktif": true
+  },
+  {
+   "id": "calisco-5601-lusetia-white",
+   "marka": "calisco",
+   "kod": "5601",
+   "ad": "Lusetia White",
+   "gorsel": "/taslar/calisco/lusetia-white.webp",
+   "ton": "gri",
+   "renk": "#cccccc",
+   "aktif": true
+  },
+  {
+   "id": "calisco-5702-lusida-grey",
+   "marka": "calisco",
+   "kod": "5702",
+   "ad": "Lusida Grey",
+   "gorsel": "/taslar/calisco/lusida-grey.webp",
+   "ton": "gri",
+   "renk": "#8b8b8b",
+   "aktif": true
+  },
+  {
+   "id": "calisco-5701-lusida-black",
+   "marka": "calisco",
+   "kod": "5701",
+   "ad": "Lusida Black",
+   "gorsel": "/taslar/calisco/lusida-black.webp",
+   "ton": "siyah",
+   "renk": "#1a1b19",
+   "aktif": true
+  },
+  {
+   "id": "calisco-4004-elatris",
+   "marka": "calisco",
+   "kod": "4004",
+   "ad": "Elatris",
+   "gorsel": "/taslar/calisco/elatris.webp",
+   "ton": "gri",
+   "renk": "#515155",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-560-alpino",
+   "marka": "cimstone",
+   "kod": "560",
+   "ad": "Alpino",
+   "gorsel": "/taslar/cimstone/alpino.webp",
+   "ton": "beyaz",
+   "renk": "#dbd8da",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-402-arcadia",
+   "marka": "cimstone",
+   "kod": "402",
+   "ad": "Arcadia",
+   "gorsel": "/taslar/cimstone/arcadia.webp",
+   "ton": "beyaz",
+   "renk": "#f1f2f4",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-930-ares",
+   "marka": "cimstone",
+   "kod": "930",
+   "ad": "Ares",
+   "gorsel": "/taslar/cimstone/ares.webp",
+   "ton": "gri",
+   "renk": "#686262",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-220-artemis",
+   "marka": "cimstone",
+   "kod": "220",
+   "ad": "Artemis",
+   "gorsel": "/taslar/cimstone/artemis.webp",
+   "ton": "beyaz",
+   "renk": "#f0eae8",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-955-barents",
+   "marka": "cimstone",
+   "kod": "955",
+   "ad": "Barents",
+   "gorsel": "/taslar/cimstone/barents.webp",
+   "ton": "beyaz",
+   "renk": "#f1f0ee",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-997-carbone",
+   "marka": "cimstone",
+   "kod": "997",
+   "ad": "Carbone",
+   "gorsel": "/taslar/cimstone/carbone.webp",
+   "ton": "gri",
+   "renk": "#363537",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-811-elvas",
+   "marka": "cimstone",
+   "kod": "811",
+   "ad": "Elvas",
+   "gorsel": "/taslar/cimstone/elvas.webp",
+   "ton": "gri",
+   "renk": "#7a7371",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-170-etna",
+   "marka": "cimstone",
+   "kod": "170",
+   "ad": "Etna",
+   "gorsel": "/taslar/cimstone/etna.webp",
+   "ton": "bej",
+   "renk": "#a29c90",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-470-fuga",
+   "marka": "cimstone",
+   "kod": "470",
+   "ad": "Fuga",
+   "gorsel": "/taslar/cimstone/fuga.webp",
+   "ton": "gri",
+   "renk": "#615f62",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-911-gharma",
+   "marka": "cimstone",
+   "kod": "911",
+   "ad": "Gharma",
+   "gorsel": "/taslar/cimstone/gharma.webp",
+   "ton": "gri",
+   "renk": "#413c36",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-465-hermes",
+   "marka": "cimstone",
+   "kod": "465",
+   "ad": "Hermes",
+   "gorsel": "/taslar/cimstone/hermes.webp",
+   "ton": "siyah",
+   "renk": "#241a19",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-100-hierapolis",
+   "marka": "cimstone",
+   "kod": "100",
+   "ad": "Hierapolis",
+   "gorsel": "/taslar/cimstone/hierapolis.webp",
+   "ton": "bej",
+   "renk": "#ded5c4",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-175-keops",
+   "marka": "cimstone",
+   "kod": "175",
+   "ad": "Keops",
+   "gorsel": "/taslar/cimstone/keops.webp",
+   "ton": "gri",
+   "renk": "#bbbab8",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-580-kromit",
+   "marka": "cimstone",
+   "kod": "580",
+   "ad": "Kromit",
+   "gorsel": "/taslar/cimstone/kromit.webp",
+   "ton": "gri",
+   "renk": "#534d4d",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-900-lapland",
+   "marka": "cimstone",
+   "kod": "900",
+   "ad": "Lapland",
+   "gorsel": "/taslar/cimstone/lapland.webp",
+   "ton": "beyaz",
+   "renk": "#ebe6e5",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-345-lebedos",
+   "marka": "cimstone",
+   "kod": "345",
+   "ad": "Lebedos",
+   "gorsel": "/taslar/cimstone/lebedos.webp",
+   "ton": "bej",
+   "renk": "#c9c1b3",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-875-linen",
+   "marka": "cimstone",
+   "kod": "875",
+   "ad": "Linen",
+   "gorsel": "/taslar/cimstone/linen.webp",
+   "ton": "bej",
+   "renk": "#d5c2b2",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-614-mirat",
+   "marka": "cimstone",
+   "kod": "614",
+   "ad": "Mirat",
+   "gorsel": "/taslar/cimstone/mirat.webp",
+   "ton": "beyaz",
+   "renk": "#efefef",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-725-mora",
+   "marka": "cimstone",
+   "kod": "725",
+   "ad": "Mora",
+   "gorsel": "/taslar/cimstone/mora.webp",
+   "ton": "beyaz",
+   "renk": "#dbd8da",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-925-nebula",
+   "marka": "cimstone",
+   "kod": "925",
+   "ad": "Nebula",
+   "gorsel": "/taslar/cimstone/nebula.webp",
+   "ton": "beyaz",
+   "renk": "#d2d1cf",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-995-nephila",
+   "marka": "cimstone",
+   "kod": "995",
+   "ad": "Nephila",
+   "gorsel": "/taslar/cimstone/nephila.webp",
+   "ton": "beyaz",
+   "renk": "#e5e4e4",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-936-olympos",
+   "marka": "cimstone",
+   "kod": "936",
+   "ad": "Olympos",
+   "gorsel": "/taslar/cimstone/olympos.webp",
+   "ton": "beyaz",
+   "renk": "#d3d2d0",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-759-savana",
+   "marka": "cimstone",
+   "kod": "759",
+   "ad": "Savana",
+   "gorsel": "/taslar/cimstone/savana.webp",
+   "ton": "siyah",
+   "renk": "#201c1f",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-990-sineda",
+   "marka": "cimstone",
+   "kod": "990",
+   "ad": "Sineda",
+   "gorsel": "/taslar/cimstone/sineda.webp",
+   "ton": "beyaz",
+   "renk": "#eceae9",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-815-smyrna",
+   "marka": "cimstone",
+   "kod": "815",
+   "ad": "Smyrna",
+   "gorsel": "/taslar/cimstone/smyrna.webp",
+   "ton": "bej",
+   "renk": "#dec6ae",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-890-terra",
+   "marka": "cimstone",
+   "kod": "890",
+   "ad": "Terra",
+   "gorsel": "/taslar/cimstone/terra.webp",
+   "ton": "bej",
+   "renk": "#d4c5a9",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-880-toros",
+   "marka": "cimstone",
+   "kod": "880",
+   "ad": "Toros",
+   "gorsel": "/taslar/cimstone/toros.webp",
+   "ton": "siyah",
+   "renk": "#1d1d1e",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-870-tundra",
+   "marka": "cimstone",
+   "kod": "870",
+   "ad": "Tundra",
+   "gorsel": "/taslar/cimstone/tundra.webp",
+   "ton": "gri",
+   "renk": "#adadad",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-935-versilia",
+   "marka": "cimstone",
+   "kod": "935",
+   "ad": "Versilia",
+   "gorsel": "/taslar/cimstone/versilia.webp",
+   "ton": "beyaz",
+   "renk": "#d2cecd",
+   "aktif": true
+  },
+  {
+   "id": "cimstone-912-troas",
+   "marka": "cimstone",
+   "kod": "912",
+   "ad": "Troas",
+   "gorsel": "/taslar/cimstone/troas.webp",
+   "ton": "bej",
+   "renk": "#b8916a",
+   "aktif": true
+  },
+  {
+   "id": "coante-5507-alba-via",
+   "marka": "coante",
+   "kod": "5507",
+   "ad": "Alba Via",
+   "gorsel": "/taslar/coante/alba-via.webp",
+   "ton": "bej",
+   "renk": "#cfc8bf",
+   "aktif": true
+  },
+  {
+   "id": "coante-4401-alia",
+   "marka": "coante",
+   "kod": "4401",
+   "ad": "Alia",
+   "gorsel": "/taslar/coante/alia.webp",
+   "ton": "beyaz",
+   "renk": "#e8e4e3",
+   "aktif": true
+  },
+  {
+   "id": "coante-3310-arctic-breeze",
+   "marka": "coante",
+   "kod": "3310",
+   "ad": "Arctic Breeze",
+   "gorsel": "/taslar/coante/arctic-breeze.webp",
+   "ton": "beyaz",
+   "renk": "#d7d1cf",
+   "aktif": true
+  },
+  {
+   "id": "coante-7716-arte-black",
+   "marka": "coante",
+   "kod": "7716",
+   "ad": "Arte Black",
+   "gorsel": "/taslar/coante/arte-black.webp",
+   "ton": "siyah",
+   "renk": "#0b0d0c",
+   "aktif": true
+  },
+  {
+   "id": "coante-7701-calacatta-edera",
+   "marka": "coante",
+   "kod": "7701",
+   "ad": "Calacatta Edera",
+   "gorsel": "/taslar/coante/calacatta-edera.webp",
+   "ton": "beyaz",
+   "renk": "#e8e8e6",
+   "aktif": true
+  },
+  {
+   "id": "coante-7702-calacatta-liana",
+   "marka": "coante",
+   "kod": "7702",
+   "ad": "Calacatta Liana",
+   "gorsel": "/taslar/coante/calacatta-liana.webp",
+   "ton": "beyaz",
+   "renk": "#e0e0de",
+   "aktif": true
+  },
+  {
+   "id": "coante-7707-calacatta-miranda",
+   "marka": "coante",
+   "kod": "7707",
+   "ad": "Calacatta Miranda",
+   "gorsel": "/taslar/coante/calacatta-miranda.webp",
+   "ton": "beyaz",
+   "renk": "#eeeeee",
+   "aktif": true
+  },
+  {
+   "id": "coante-7715-calacatta-suesta",
+   "marka": "coante",
+   "kod": "7715",
+   "ad": "Calacatta Suesta",
+   "gorsel": "/taslar/coante/calacatta-sueste.webp",
+   "ton": "beyaz",
+   "renk": "#ececea",
+   "aktif": true
+  },
+  {
+   "id": "coante-7712-calacatta-valiente",
+   "marka": "coante",
+   "kod": "7712",
+   "ad": "Calacatta Valiente",
+   "gorsel": "/taslar/coante/calacatta-valiente.webp",
+   "ton": "gri",
+   "renk": "#ccc7bf",
+   "aktif": true
+  },
+  {
+   "id": "coante-2202-cosmic",
+   "marka": "coante",
+   "kod": "2202",
+   "ad": "Cosmic",
+   "gorsel": "/taslar/coante/cosmic.webp",
+   "ton": "siyah",
+   "renk": "#111115",
+   "aktif": true
+  },
+  {
+   "id": "coante-1106-diversa",
+   "marka": "coante",
+   "kod": "1106",
+   "ad": "Diversa",
+   "gorsel": "/taslar/coante/diversa.webp",
+   "ton": "gri",
+   "renk": "#55504c",
+   "aktif": true
+  },
+  {
+   "id": "coante-5501-dreamy",
+   "marka": "coante",
+   "kod": "5501",
+   "ad": "Dreamy",
+   "gorsel": "/taslar/coante/dreamy.webp",
+   "ton": "beyaz",
+   "renk": "#e5e4e3",
+   "aktif": true
+  },
+  {
+   "id": "coante-1101-elysee",
+   "marka": "coante",
+   "kod": "1101",
+   "ad": "Elysee",
+   "gorsel": "/taslar/coante/elysee.webp",
+   "ton": "beyaz",
+   "renk": "#e2dedb",
+   "aktif": true
+  },
+  {
+   "id": "coante-3313-hielo",
+   "marka": "coante",
+   "kod": "3313",
+   "ad": "Hielo",
+   "gorsel": "/taslar/coante/hielo.webp",
+   "ton": "beyaz",
+   "renk": "#e2e3de",
+   "aktif": true
+  },
+  {
+   "id": "coante-3302-hygassos",
+   "marka": "coante",
+   "kod": "3302",
+   "ad": "Hygassos",
+   "gorsel": "/taslar/coante/hygassos.webp",
+   "ton": "siyah",
+   "renk": "#06090e",
+   "aktif": true
+  },
+  {
+   "id": "coante-3305-idyma",
+   "marka": "coante",
+   "kod": "3305",
+   "ad": "Idyma",
+   "gorsel": "/taslar/coante/idyma.webp",
+   "ton": "beyaz",
+   "renk": "#ddd8d2",
+   "aktif": true
+  },
+  {
+   "id": "coante-3307-kalynda",
+   "marka": "coante",
+   "kod": "3307",
+   "ad": "Kalynda",
+   "gorsel": "/taslar/coante/kalynda.webp",
+   "ton": "bej",
+   "renk": "#a89785",
+   "aktif": true
+  },
+  {
+   "id": "coante-3303-kaunos",
+   "marka": "coante",
+   "kod": "3303",
+   "ad": "Kaunos",
+   "gorsel": "/taslar/coante/kaunos.webp",
+   "ton": "gri",
+   "renk": "#a1a1a1",
+   "aktif": true
+  },
+  {
+   "id": "coante-3301-keramos",
+   "marka": "coante",
+   "kod": "3301",
+   "ad": "Keramos",
+   "gorsel": "/taslar/coante/keramos.webp",
+   "ton": "beyaz",
+   "renk": "#e3e2e0",
+   "aktif": true
+  },
+  {
+   "id": "coante-1104-magnetite",
+   "marka": "coante",
+   "kod": "1104",
+   "ad": "Magnetite",
+   "gorsel": "/taslar/coante/magnetite.webp",
+   "ton": "gri",
+   "renk": "#555555",
+   "aktif": true
+  },
+  {
+   "id": "coante-5503-magnificent",
+   "marka": "coante",
+   "kod": "5503",
+   "ad": "Magnificent",
+   "gorsel": "/taslar/coante/magnificent.webp",
+   "ton": "gri",
+   "renk": "#727274",
+   "aktif": true
+  },
+  {
+   "id": "coante-3312-milet",
+   "marka": "coante",
+   "kod": "3312",
+   "ad": "Milet",
+   "gorsel": "/taslar/coante/milet.webp",
+   "ton": "gri",
+   "renk": "#515151",
+   "aktif": true
+  },
+  {
+   "id": "coante-3308-mystic-blue",
+   "marka": "coante",
+   "kod": "3308",
+   "ad": "Mystic Blue",
+   "gorsel": "/taslar/coante/mystic-blue.webp",
+   "ton": "siyah",
+   "renk": "#111214",
+   "aktif": true
+  },
+  {
+   "id": "coante-1102-narcissus",
+   "marka": "coante",
+   "kod": "1102",
+   "ad": "Narcissus",
+   "gorsel": "/taslar/coante/narcissus.webp",
+   "ton": "gri",
+   "renk": "#aba39d",
+   "aktif": true
+  },
+  {
+   "id": "coante-5502-nocturne",
+   "marka": "coante",
+   "kod": "5502",
+   "ad": "Nocturne",
+   "gorsel": "/taslar/coante/nocturne.webp",
+   "ton": "siyah",
+   "renk": "#040506",
+   "aktif": true
+  },
+  {
+   "id": "coante-1105-regina",
+   "marka": "coante",
+   "kod": "1105",
+   "ad": "Regina",
+   "gorsel": "/taslar/coante/regina.webp",
+   "ton": "gri",
+   "renk": "#aba39d",
+   "aktif": true
+  },
+  {
+   "id": "coante-2203-regulus",
+   "marka": "coante",
+   "kod": "2203",
+   "ad": "Regulus",
+   "gorsel": "/taslar/coante/regulus.webp",
+   "ton": "gri",
+   "renk": "#515352",
+   "aktif": true
+  },
+  {
+   "id": "coante-1103-snow-flake",
+   "marka": "coante",
+   "kod": "1103",
+   "ad": "Snow Flake",
+   "gorsel": "/taslar/coante/snow-flake.webp",
+   "ton": "beyaz",
+   "renk": "#dfdeda",
+   "aktif": true
+  },
+  {
+   "id": "coante-2201-starlet",
+   "marka": "coante",
+   "kod": "2201",
+   "ad": "Starlet",
+   "gorsel": "/taslar/coante/starlet.webp",
+   "ton": "beyaz",
+   "renk": "#e1dada",
+   "aktif": true
+  },
+  {
+   "id": "coante-9901-statuario-exclusive",
+   "marka": "coante",
+   "kod": "9901",
+   "ad": "Statuario Exclusive",
+   "gorsel": "/taslar/coante/statuario-exclusive.webp",
+   "ton": "beyaz",
+   "renk": "#e5e5e5",
+   "aktif": true
+  },
+  {
+   "id": "coante-7706-talia-grey",
+   "marka": "coante",
+   "kod": "7706",
+   "ad": "Talia Grey",
+   "gorsel": "/taslar/coante/talia-grey.webp",
+   "ton": "beyaz",
+   "renk": "#ddd8d5",
+   "aktif": true
+  },
+  {
+   "id": "coante-7709-zenit",
+   "marka": "coante",
+   "kod": "7709",
+   "ad": "Zenit",
+   "gorsel": "/taslar/coante/zenit.webp",
+   "ton": "gri",
+   "renk": "#383a3a",
+   "aktif": true
+  },
+  {
+   "id": "granit-absolute-black",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Absolute Black",
+   "gorsel": "/taslar/granit/absolute-black.webp",
+   "ton": "siyah",
+   "renk": "#1e1e1c",
+   "aktif": true
+  },
+  {
+   "id": "granit-antiqu-labrad",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Antiqu Labrad",
+   "gorsel": "/taslar/granit/antiqu-labrad.webp",
+   "ton": "kirmizi",
+   "renk": "#554131",
+   "aktif": true
+  },
+  {
+   "id": "granit-bianco-dalmata",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Bianco Dalmata",
+   "gorsel": "/taslar/granit/bianco-dalmata.webp",
+   "ton": "gri",
+   "renk": "#746e66",
+   "aktif": true
+  },
+  {
+   "id": "granit-bianco-sardo-light",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Bianco Sardo Light",
+   "gorsel": "/taslar/granit/bianco-sardo-light.webp",
+   "ton": "kahve",
+   "renk": "#7f7969",
+   "aktif": true
+  },
+  {
+   "id": "granit-blue-pearl",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Blue Pearl",
+   "gorsel": "/taslar/granit/blue-pearl.webp",
+   "ton": "siyah",
+   "renk": "#302d29",
+   "aktif": true
+  },
+  {
+   "id": "granit-chida-white",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Chida White",
+   "gorsel": "/taslar/granit/chida-white.webp",
+   "ton": "bej",
+   "renk": "#9c9781",
+   "aktif": true
+  },
+  {
+   "id": "granit-crema-perla",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Crema Perla",
+   "gorsel": "/taslar/granit/crema-perla.webp",
+   "ton": "kahve",
+   "renk": "#8a8167",
+   "aktif": true
+  },
+  {
+   "id": "granit-crystal-yellow",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Crystal Yellow",
+   "gorsel": "/taslar/granit/cyrstal-yellow.webp",
+   "ton": "kahve",
+   "renk": "#7f7056",
+   "aktif": true
+  },
+  {
+   "id": "granit-giallo-veneziano-fiorito",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Giallo Veneziano Fiorito",
+   "gorsel": "/taslar/granit/giallo-veneziano-fioritto.webp",
+   "ton": "kahve",
+   "renk": "#6c573e",
+   "aktif": true
+  },
+  {
+   "id": "granit-labrador-hq",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Labrador HQ",
+   "gorsel": "/taslar/granit/labrador-hq.webp",
+   "ton": "siyah",
+   "renk": "#2f3129",
+   "aktif": true
+  },
+  {
+   "id": "granit-nero-zimbabwe",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Nero Zimbabwe",
+   "gorsel": "/taslar/granit/nero-zimbabwe.webp",
+   "ton": "siyah",
+   "renk": "#1d1d1d",
+   "aktif": true
+  },
+  {
+   "id": "granit-new-imperial-red",
+   "marka": "granit",
+   "kod": "",
+   "ad": "New Imperial Red",
+   "gorsel": "/taslar/granit/new-imperial-red.webp",
+   "ton": "kirmizi",
+   "renk": "#573e32",
+   "aktif": true
+  },
+  {
+   "id": "granit-p-white",
+   "marka": "granit",
+   "kod": "",
+   "ad": "P White",
+   "gorsel": "/taslar/granit/p-white.webp",
+   "ton": "gri",
+   "renk": "#73726f",
+   "aktif": true
+  },
+  {
+   "id": "granit-perla-white",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Perla White",
+   "gorsel": "/taslar/granit/perla-white.webp",
+   "ton": "gri",
+   "renk": "#969692",
+   "aktif": true
+  },
+  {
+   "id": "granit-rain-forest-brown",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Rain Forest Brown",
+   "gorsel": "/taslar/granit/rain-forest-brown.webp",
+   "ton": "kahve",
+   "renk": "#76634b",
+   "aktif": true
+  },
+  {
+   "id": "granit-rain-forest-green",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Rain Forest Green",
+   "gorsel": "/taslar/granit/rain-forest-green.webp",
+   "ton": "yesil",
+   "renk": "#262720",
+   "aktif": true
+  },
+  {
+   "id": "granit-rosa-minho",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Rosa Minho",
+   "gorsel": "/taslar/granit/rosa-minho.webp",
+   "ton": "kahve",
+   "renk": "#6f6954",
+   "aktif": true
+  },
+  {
+   "id": "granit-rosa-porrino",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Rosa Porrino",
+   "gorsel": "/taslar/granit/rosa-porrino.webp",
+   "ton": "kahve",
+   "renk": "#6e6452",
+   "aktif": true
+  },
+  {
+   "id": "granit-rosavel",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Rosavel",
+   "gorsel": "/taslar/granit/rosavel.webp",
+   "ton": "kirmizi",
+   "renk": "#857d63",
+   "aktif": true
+  },
+  {
+   "id": "granit-rosy-pink",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Rosy Pink",
+   "gorsel": "/taslar/granit/rosy-pink.webp",
+   "ton": "kirmizi",
+   "renk": "#735f4a",
+   "aktif": true
+  },
+  {
+   "id": "granit-star-galaxy",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Star Galaxy",
+   "gorsel": "/taslar/granit/star-galaxy.webp",
+   "ton": "siyah",
+   "renk": "#181913",
+   "aktif": true
+  },
+  {
+   "id": "granit-tan-brown",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Tan Brown",
+   "gorsel": "/taslar/granit/tan-brown.webp",
+   "ton": "siyah",
+   "renk": "#2c2a21",
+   "aktif": true
+  },
+  {
+   "id": "granit-verde-guatemala",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Verde Guatemala",
+   "gorsel": "/taslar/granit/verde-guatemala.webp",
+   "ton": "yesil",
+   "renk": "#273425",
+   "aktif": true
+  },
+  {
+   "id": "granit-verde-star",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Verde Star",
+   "gorsel": "/taslar/granit/verde-star.webp",
+   "ton": "yesil",
+   "renk": "#2f3027",
+   "aktif": true
+  },
+  {
+   "id": "granit-volga-blue",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Volga Blue",
+   "gorsel": "/taslar/granit/volga-blue.webp",
+   "ton": "siyah",
+   "renk": "#1e1c1a",
+   "aktif": true
+  },
+  {
+   "id": "belenco-babilon",
+   "marka": "belenco",
+   "kod": "",
+   "ad": "Babilon",
+   "gorsel": "/taslar/belenco/babilon.webp",
+   "ton": "kahve",
+   "renk": "#615a51",
+   "aktif": false
+  },
+  {
+   "id": "belenco-babilon-seta",
+   "marka": "belenco",
+   "kod": "",
+   "ad": "Babilon Seta",
+   "gorsel": "/taslar/belenco/babilon-seta.webp",
+   "ton": "kahve",
+   "renk": "#676056",
+   "aktif": false
+  },
+  {
+   "id": "calisco-chantra",
+   "marka": "calisco",
+   "kod": "",
+   "ad": "Chantra",
+   "gorsel": "/taslar/calisco/chantra.webp",
+   "ton": "gri",
+   "renk": "#b8b8b7",
+   "aktif": false
+  },
+  {
+   "id": "calisco-daisy",
+   "marka": "calisco",
+   "kod": "",
+   "ad": "Daisy",
+   "gorsel": "/taslar/calisco/daisy.webp",
+   "ton": "beyaz",
+   "renk": "#ebecee",
+   "aktif": false
+  },
+  {
+   "id": "cimstone-boreas",
+   "marka": "cimstone",
+   "kod": "",
+   "ad": "Boreas",
+   "gorsel": "/taslar/cimstone/boreas.webp",
+   "ton": "gri",
+   "renk": "#454444",
+   "aktif": false
+  },
+  {
+   "id": "cimstone-lapaz",
+   "marka": "cimstone",
+   "kod": "",
+   "ad": "Lapaz",
+   "gorsel": "/taslar/cimstone/lapaz.webp",
+   "ton": "bej",
+   "renk": "#ae9c87",
+   "aktif": false
+  },
+  {
+   "id": "coante-gaia",
+   "marka": "coante",
+   "kod": "",
+   "ad": "Gaia",
+   "gorsel": "/taslar/coante/gaia.webp",
+   "ton": "siyah",
+   "renk": "#2a2522",
+   "aktif": false
+  },
+  {
+   "id": "coante-irena",
+   "marka": "coante",
+   "kod": "",
+   "ad": "Irena",
+   "gorsel": "/taslar/coante/irena.webp",
+   "ton": "beyaz",
+   "renk": "#e4e4e2",
+   "aktif": false
+  },
+  {
+   "id": "granit-baltic-brown",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Baltic Brown",
+   "gorsel": "/taslar/granit/baltic-brown.webp",
+   "ton": "kahve",
+   "renk": "#423c2e",
+   "aktif": false
+  },
+  {
+   "id": "granit-black-marinace",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Black Marinace",
+   "gorsel": "/taslar/granit/black-marinace.webp",
+   "ton": "gri",
+   "renk": "#46463a",
+   "aktif": false
+  },
+  {
+   "id": "granit-coral-black",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Coral Black",
+   "gorsel": "/taslar/granit/coral-black.webp",
+   "ton": "gri",
+   "renk": "#515252",
+   "aktif": false
+  },
+  {
+   "id": "granit-coral-mist",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Coral Mist",
+   "gorsel": "/taslar/granit/coral-mist.webp",
+   "ton": "kahve",
+   "renk": "#554736",
+   "aktif": false
+  },
+  {
+   "id": "granit-desert-black",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Desert Black",
+   "gorsel": "/taslar/granit/desert-black.webp",
+   "ton": "siyah",
+   "renk": "#2e2f27",
+   "aktif": false
+  },
+  {
+   "id": "granit-english-pearl",
+   "marka": "granit",
+   "kod": "",
+   "ad": "English Pearl",
+   "gorsel": "/taslar/granit/english-pearl.webp",
+   "ton": "gri",
+   "renk": "#888a8c",
+   "aktif": false
+  },
+  {
+   "id": "granit-giallo-ornamontale",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Giallo Ornamontale",
+   "gorsel": "/taslar/granit/giallo-ornamontale.webp",
+   "ton": "kahve",
+   "renk": "#988d6e",
+   "aktif": false
+  },
+  {
+   "id": "granit-green-butterfly",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Green Butterfly",
+   "gorsel": "/taslar/granit/green-butterfly.webp",
+   "ton": "siyah",
+   "renk": "#26241e",
+   "aktif": false
+  },
+  {
+   "id": "granit-green-marinace",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Green Marinace",
+   "gorsel": "/taslar/granit/green-marinace.webp",
+   "ton": "gri",
+   "renk": "#474339",
+   "aktif": false
+  },
+  {
+   "id": "granit-multicolor",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Multicolor",
+   "gorsel": "/taslar/granit/multicolor.webp",
+   "ton": "siyah",
+   "renk": "#483322",
+   "aktif": false
+  },
+  {
+   "id": "granit-rosa-beta",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Rosa Beta",
+   "gorsel": "/taslar/granit/rosa-beta.webp",
+   "ton": "kahve",
+   "renk": "#837d6b",
+   "aktif": false
+  },
+  {
+   "id": "granit-rosa-marina",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Rosa Marina",
+   "gorsel": "/taslar/granit/rosa-marina.webp",
+   "ton": "kahve",
+   "renk": "#4f3e2d",
+   "aktif": false
+  },
+  {
+   "id": "granit-santiago-red",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Santiago Red",
+   "gorsel": "/taslar/granit/santiago-red.webp",
+   "ton": "kirmizi",
+   "renk": "#3c3023",
+   "aktif": false
+  },
+  {
+   "id": "granit-shivakashy",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Shivakashy",
+   "gorsel": "/taslar/granit/shivakashy.webp",
+   "ton": "bej",
+   "renk": "#9e947b",
+   "aktif": false
+  },
+  {
+   "id": "granit-verde-fouco",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Verde Fouco",
+   "gorsel": "/taslar/granit/verde-fouco.webp",
+   "ton": "yesil",
+   "renk": "#555349",
+   "aktif": false
+  },
+  {
+   "id": "granit-vermont",
+   "marka": "granit",
+   "kod": "",
+   "ad": "Vermont",
+   "gorsel": "/taslar/granit/vermont.webp",
+   "ton": "kahve",
+   "renk": "#6c6755",
+   "aktif": false
+  }
+ ]
+}

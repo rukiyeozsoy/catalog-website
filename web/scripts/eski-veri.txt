@@ -1,0 +1,165 @@
+﻿belenco|1|4043 Aizano|/CoreBlogTema/images/belenco/aizano.jpg|1
+belenco|2|4043 Aizano Seta|/CoreBlogTema/images/belenco/aizano_seta.jpg|1
+belenco|3|9113 Alinda|/CoreBlogTema/images/belenco/alinda.jpg|1
+belenco|6|1124 Amalfi|/CoreBlogTema/images/belenco/amalfi.jpg|1
+belenco|7|8113 Anemon|/CoreBlogTema/images/belenco/anemon.jpg|1
+belenco|8|2110 Angel White|/CoreBlogTema/images/belenco/angel_white.jpg|1
+belenco|10|7227 Armilla|/CoreBlogTema/images/belenco/armilla.jpg|1
+belenco|11|6229 Aspendos|/CoreBlogTema/images/belenco/aspendos.jpg|1
+belenco|12|2218 Aurico|/CoreBlogTema/images/belenco/aurico.jpg|1
+belenco|13|2254 Aurora|/CoreBlogTema/images/belenco/aurora.jpg|1
+belenco|16|6114 Belluno|/CoreBlogTema/images/belenco/belluno.jpg|1
+belenco|17|6114 Belluno Soft Touch|/CoreBlogTema/images/belenco/belluno_soft_touch.jpg|1
+belenco|18|3333 Boletus|/CoreBlogTema/images/belenco/boletus.jpg|1
+belenco|19|3333 Boletus Seta|/CoreBlogTema/images/belenco/boletus_seta.jpg|1
+belenco|20|7119 Calacatta Venatino|/CoreBlogTema/images/belenco/calacatta_venatino.jpg|1
+belenco|21|9119 Calacatta Veneto|/CoreBlogTema/images/belenco/calacatta_veneto.jpg|1
+belenco|22|8119 Calacatta Verona|/CoreBlogTema/images/belenco/calacatta_verona.jpg|1
+belenco|23|1219 Calacatta Victory|/CoreBlogTema/images/belenco/calacatta_victory.jpg|1
+belenco|24|5114 Carola|/CoreBlogTema/images/belenco/carola.jpg|1
+belenco|25|8123 Carrara Luca|/CoreBlogTema/images/belenco/carrara_luco.jpg|1
+belenco|26|4458 Charka Beige|/CoreBlogTema/images/belenco/charka_beige.jpg|1
+belenco|27|2530 Charmy|/CoreBlogTema/images/belenco/charmy.jpg|1
+belenco|28|8250 Columbia Gray|/CoreBlogTema/images/belenco/columbia_gray.jpg|1
+belenco|29|3113 Daphne Crack |/CoreBlogTema/images/belenco/daphne_crack.jpg|1
+belenco|30|4110 Diamond White|/CoreBlogTema/images/belenco/diamond_white.jpg|1
+belenco|31|5250 Elixir White|/CoreBlogTema/images/belenco/elixir_white.jpg|1
+belenco|34|3152 Ellsworth Ice|/CoreBlogTema/images/belenco/ellsworth_ice.jpg|1
+belenco|35|6139 Everest White|/CoreBlogTema/images/belenco/everest_white.jpg|1
+belenco|36|4227 Fairy White|/CoreBlogTema/images/belenco/fairy_white.jpg|1
+belenco|37|5050 Forza Füme|/CoreBlogTema/images/belenco/forza_füme.jpg|1
+belenco|38|5751 Gala Black|/CoreBlogTema/images/belenco/gala_black.jpg|1
+belenco|39|3221 Halo|/CoreBlogTema/images/belenco/halo.jpg|1
+belenco|40|1110 Iceberg|/CoreBlogTema/images/belenco/iceberg.jpg|1
+belenco|41|8224 Interstellar|/CoreBlogTema/images/belenco/interstellar.jpg|1
+belenco|42|5139 Juliet White|/CoreBlogTema/images/belenco/juliet_white.jpg|1
+belenco|43|4123 Kashmera White|/CoreBlogTema/images/belenco/kashmera_white.jpg|1
+belenco|44|4262 Kristella White|/CoreBlogTema/images/belenco/kristella_white.jpg|1
+belenco|45|4524 La Luna|/CoreBlogTema/images/belenco/la_luna.jpg|1
+belenco|46|9219 Marquina Tierra|/CoreBlogTema/images/belenco/marquina_tierra.jpg|1
+belenco|47|7537 Metropol Grey|/CoreBlogTema/images/belenco/metropol_grey.jpg|1
+belenco|48|7537 Metropol Grey Seta|/CoreBlogTema/images/belenco/metropol_grey_seta.jpg|1
+belenco|49|5113 Minta|/CoreBlogTema/images/belenco/minta.jpg|1
+belenco|50|5329 Mocca Mousse|/CoreBlogTema/images/belenco/mocca_mousse.jpg|1
+belenco|51|8262 Mont Blanc Snow|/CoreBlogTema/images/belenco/mont_black_snow.jpg|1
+belenco|52|2262 Mont Clair Snow|/CoreBlogTema/images/belenco/mont_clair_snow.jpg|1
+belenco|53|7543 Montana|/CoreBlogTema/images/belenco/montana.jpg|1
+belenco|54|3618 Olympos|/CoreBlogTema/images/belenco/olympos.jpg|1
+belenco|55|7220 Pantheon|/CoreBlogTema/images/belenco/pantheon.jpg|1
+belenco|56|3555 Parma|/CoreBlogTema/images/belenco/parma.jpg|1
+belenco|57|1123 Perla|/CoreBlogTema/images/belenco/perla.jpg|1
+belenco|58|1127 Pixie Wings|/CoreBlogTema/images/belenco/pixie_wings.jpg|1
+belenco|59|4532 Pristine|/CoreBlogTema/images/belenco/pristine.jpg|1
+belenco|60|4217 Rapture|/CoreBlogTema/images/belenco/rapture.jpg|1
+belenco|61|2849 Retro|/CoreBlogTema/images/belenco/retro.jpg|1
+belenco|62|4444 Sahara Beige|/CoreBlogTema/images/belenco/sahara_beige.jpg|1
+belenco|63|8727 Spa Black|/CoreBlogTema/images/belenco/spa_black.jpg|1
+belenco|64|8727 Spa Black Seta|/CoreBlogTema/images/belenco/spa_black_seta.jpg|1
+belenco|65|6523 Starlight|/CoreBlogTema/images/belenco/starlight.jpg|1
+belenco|66|5219 Statuario Crux|/CoreBlogTema/images/belenco/statuario_crux.jpg|1
+belenco|67|2214 Teos|/CoreBlogTema/images/belenco/teos.jpg|1
+belenco|68|2214 Teos Seta|/CoreBlogTema/images/belenco/teos_seta.jpg|1
+belenco|69|4535 Terre Grey|/CoreBlogTema/images/belenco/terre_grey.jpg|1
+belenco|70|4212 Vega|/CoreBlogTema/images/belenco/vega.jpg|1
+belenco|71|8765 Volcano Black|/CoreBlogTema/images/belenco/volcano_black.jpg|1
+belenco|72|8765 Volcano Black Seta|/CoreBlogTema/images/belenco/volcano_black_seta.jpg|1
+calisco|1|2210 Sadira|/CoreBlogTema/images/calisco/sadira.jpeg|1
+calisco|2|2103 Sima|/CoreBlogTema/images/calisco/sima.jpeg|1
+calisco|3|2209 Rugiada|/CoreBlogTema/images/calisco/rugiada.jpeg|1
+calisco|4|2001 Cordelia|/CoreBlogTema/images/calisco/cordelia.jpeg|1
+calisco|5|2101 Admira|/CoreBlogTema/images/calisco/admira.jpeg|1
+calisco|6|2102 Visendra|/CoreBlogTema/images/calisco/visendra.jpeg|1
+calisco|7|3201 Mivera|/CoreBlogTema/images/calisco/mivera.jpeg|1
+calisco|8|2005 Caramela|/CoreBlogTema/images/calisco/caramela.jpeg|1
+calisco|9|3001 Aymina|/CoreBlogTema/images/calisco/aymina.jpeg|1
+calisco|10|5601 Lusetia White|/CoreBlogTema/images/calisco/lusetia_white.jpeg|1
+calisco|11|5702 Lusida Grey|/CoreBlogTema/images/calisco/lusida_grey.jpeg|1
+calisco|12|5701 Lusida Black|/CoreBlogTema/images/calisco/lusida_black.jpeg|1
+calisco|14|4004 Elatris |/CoreBlogTema/images/calisco/elatris.jpeg|1
+cimstone|1|560 Alpino|/CoreBlogTema/images/cimstone/alpino.jpg|1
+cimstone|2|402 Arcadia|/CoreBlogTema/images/cimstone/arcadia.jpg|1
+cimstone|3|930 Ares|/CoreBlogTema/images/cimstone/ares.jpg|1
+cimstone|4|220 Artemis|/CoreBlogTema/images/cimstone/artemis.jpg|1
+cimstone|5|955 Barents|/CoreBlogTema/images/cimstone/barents.jpg|1
+cimstone|7|997 Carbone|/CoreBlogTema/images/cimstone/carbone.jpg|1
+cimstone|8|811 Elvas|/CoreBlogTema/images/cimstone/elvas.jpg|1
+cimstone|9|170 Etna|/CoreBlogTema/images/cimstone/etna.jpg|1
+cimstone|10|470 Fuga|/CoreBlogTema/images/cimstone/fuga.jpg|1
+cimstone|11|911 Gharma|/CoreBlogTema/images/cimstone/gharma.jpg|1
+cimstone|12|465 Hermes|/CoreBlogTema/images/cimstone/hermes.jpg|1
+cimstone|13|100 Hierapolis|/CoreBlogTema/images/cimstone/hierapolis.jpg|1
+cimstone|14|175 Keops|/CoreBlogTema/images/cimstone/keops.jpg|1
+cimstone|15|580 Kromit|/CoreBlogTema/images/cimstone/kromit.jpg|1
+cimstone|17|900 Lapland|/CoreBlogTema/images/cimstone/lapland.jpg|1
+cimstone|18|345 Lebedos|/CoreBlogTema/images/cimstone/lebedos.jpg|1
+cimstone|19|875 Linen|/CoreBlogTema/images/cimstone/linen.jpg|1
+cimstone|20|614 Mirat|/CoreBlogTema/images/cimstone/mirat.jpg|1
+cimstone|21|725 Mora|/CoreBlogTema/images/cimstone/mora.jpg|1
+cimstone|22|925 Nebula|/CoreBlogTema/images/cimstone/nebula.jpg|1
+cimstone|23|995 Nephila|/CoreBlogTema/images/cimstone/nephila.jpg|1
+cimstone|24|936 Olympos|/CoreBlogTema/images/cimstone/olympos.jpg|1
+cimstone|25|759 Savana|/CoreBlogTema/images/cimstone/savana.jpg|1
+cimstone|27|990 Sineda|/CoreBlogTema/images/cimstone/sineda.jpg|1
+cimstone|28|815 Smyrna|/CoreBlogTema/images/cimstone/smyrna.jpg|1
+cimstone|29|890 Terra|/CoreBlogTema/images/cimstone/terra.jpg|1
+cimstone|30|880 Toros |/CoreBlogTema/images/cimstone/toros.jpg|1
+cimstone|31|870 Tundra|/CoreBlogTema/images/cimstone/tundra.jpg|1
+cimstone|32|935 Versilia|/CoreBlogTema/images/cimstone/versilia.jpg|1
+cimstone|33|912 Troas|/CoreBlogTema/images/cimstone/troas.jpg|1
+coante|1|5507 Alba Via|/CoreBlogTema/images/coante/alba_via.jpg|1
+coante|2|4401 Alia|/CoreBlogTema/images/coante/alia.jpg|1
+coante|3|3310 Arctic Breeze|/CoreBlogTema/images/coante/arctic_breeze.jpg|1
+coante|4|7716 Arte Black|/CoreBlogTema/images/coante/arte_black.jpg|1
+coante|5|7701 Calacatta Edera|/CoreBlogTema/images/coante/calacatta_edera.jpg|1
+coante|6|7702 Calacatta Liana|/CoreBlogTema/images/coante/calacatta_liana.jpg|1
+coante|7|7707 Calacatta Miranda|/CoreBlogTema/images/coante/calacatta_miranda.jpg|1
+coante|8|7715 Calacatta Suesta|/CoreBlogTema/images/coante/calacatta_sueste.jpg|1
+coante|9|7712 Calacatta Valiente|/CoreBlogTema/images/coante/calacatta_valiente.jpg|1
+coante|10|2202 Cosmic|/CoreBlogTema/images/coante/cosmic.jpg|1
+coante|11|1106 Diversa|/CoreBlogTema/images/coante/diversa.jpg|1
+coante|12|5501 Dreamy|/CoreBlogTema/images/coante/dreamy.jpg|1
+coante|13|1101 Elysee|/CoreBlogTema/images/coante/elysee.jpg|1
+coante|14|3313 Hielo|/CoreBlogTema/images/coante/hielo.jpg|1
+coante|15|3302 Hygassos|/CoreBlogTema/images/coante/hygassos.jpg|1
+coante|16|3305 Idyma|/CoreBlogTema/images/coante/idyma.jpg|1
+coante|17|3307 Kalynda|/CoreBlogTema/images/coante/kalynda.jpg|1
+coante|18|3303 Kaunos|/CoreBlogTema/images/coante/kaunos.jpg|1
+coante|19|3301 Keramos|/CoreBlogTema/images/coante/keramos.jpg|1
+coante|20|1104 Magnetite|/CoreBlogTema/images/coante/magnetite.jpg|1
+coante|21|5503 Magnificent|/CoreBlogTema/images/coante/magnificent.jpg|1
+coante|22|3312 Milet|/CoreBlogTema/images/coante/milet.jpg|1
+coante|24|3308 Mystic Blue|/CoreBlogTema/images/coante/mystic_blue.jpg|1
+coante|25|1102 Narcissus|/CoreBlogTema/images/coante/narcissus.jpg|1
+coante|26|5502 Nocturne|/CoreBlogTema/images/coante/nocturne.jpg|1
+coante|27|1105 Regina|/CoreBlogTema/images/coante/regina.jpg|1
+coante|28|2203 Regulus|/CoreBlogTema/images/coante/regulus.jpg|1
+coante|29|1103 Snow Flake|/CoreBlogTema/images/coante/snow_flake.jpg|1
+coante|30|2201 Starlet|/CoreBlogTema/images/coante/starlet.jpg|1
+coante|32|9901 Statuario Exclusive|/CoreBlogTema/images/coante/statuario_exclusive.jpg|1
+coante|33|7706 Talia Grey|/CoreBlogTema/images/coante/talia_grey.jpg|1
+coante|34|7709 Zenit |/CoreBlogTema/images/coante/zenit.jpg|1
+granit|1|Absolute Black|/CoreBlogTema/images/granit/absolute_black.webp|1
+granit|2|Antiqu Labrad|/CoreBlogTema/images/granit/antiqu_labrad.webp|1
+granit|4|Bianco Dalmata|/CoreBlogTema/images/granit/bianco_dalmata.webp|1
+granit|5|Bianco Sardo Light|/CoreBlogTema/images/granit/bianco_sardo_light.webp|1
+granit|8|Blue Pearl|/CoreBlogTema/images/granit/blue_pearl.webp|1
+granit|9|Chida White|/CoreBlogTema/images/granit/chida_white.webp|1
+granit|12|Crema Perla|/CoreBlogTema/images/granit/crema_perla.webp|1
+granit|13|Cyrstal Yellow|/CoreBlogTema/images/granit/cyrstal_yellow.webp|1
+granit|17|Giallo Veneziano Fioritoo|/CoreBlogTema/images/granit/giallo_veneziano_fioritto.webp|1
+granit|20|Labrador HQ|/CoreBlogTema/images/granit/labrador_hq.webp|1
+granit|22|Nero Zimbabwe|/CoreBlogTema/images/granit/nero_zimbabwe.webp|1
+granit|23|New Imperial Red|/CoreBlogTema/images/granit/new_imperial_red.webp|1
+granit|24|P White |/CoreBlogTema/images/granit/p_white.webp|1
+granit|25|Perla White|/CoreBlogTema/images/granit/perla_white.webp|1
+granit|26|Rain Forest Brown|/CoreBlogTema/images/granit/rain_forest_brown.webp|1
+granit|27|Rain Forest Green|/CoreBlogTema/images/granit/rain_forest_green.webp|1
+granit|30|Rosa Minho|/CoreBlogTema/images/granit/rosa_minho.webp|1
+granit|31|Rosa Porrino|/CoreBlogTema/images/granit/rosa_porrino.webp|1
+granit|32|Rosavel|/CoreBlogTema/images/granit/rosavel.webp|1
+granit|33|Rosy Pink |/CoreBlogTema/images/granit/rosy_pink.webp|1
+granit|36|Star Galaxy|/CoreBlogTema/images/granit/star_galaxy.webp|1
+granit|37|Tan Brown|/CoreBlogTema/images/granit/tan_brown.webp|1
+granit|39|Verde Guatemala|/CoreBlogTema/images/granit/verde_guatemala.webp|1
+granit|40|Verde Star|/CoreBlogTema/images/granit/verde_star.webp|1
+granit|43|Volga Blue|/CoreBlogTema/images/granit/volga_blue.webp|1
