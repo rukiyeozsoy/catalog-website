@@ -1,29 +1,48 @@
 ÖZSOY MERMER WEB SİTESİ - YAPILACAKLAR
 Son güncelleme: 29.12.2026
 
-YAYIN
-[ ] npm run paket çalıştır, zip'i Plesk'te eskisinin üstüne çıkar
+1) YAYIN
+[ ] Bekleyen kod değişikliklerini commit'le ve pushla
+[ ] web klasöründe npm run paket çalıştır
     (dist klasöründeki yerel panel verilerini siler)
+[ ] dist/ozsoy-site.zip dosyasını Plesk'te eskisinin üstüne çıkar, httpdocs'u boşaltma
 [ ] Plesk: http adresini https'e yönlendir
 [ ] Plesk: www adresini ozsoygranit.com.tr'ye yönlendir
 
-GOOGLE
-[ ] Search Console'a siteyi ekle, https://ozsoygranit.com.tr/sitemap.xml gönder
-[ ] Google İşletme Profili bilgilerini tamamla: web sitesi, çalışma saatleri, fotoğraflar
-[ ] Memnun müşterilerden Google yorumu iste
+2) GOOGLE SEARCH CONSOLE (yayından sonra)
+[ ] search.google.com/search-console adresinde ozsoygranit.com.tr'yi ekle ve doğrula
+[ ] Site haritasını gönder: https://ozsoygranit.com.tr/sitemap.xml
+[ ] URL denetimi ile dizine eklenmesini iste:
+    ana sayfa, /koleksiyon/, /renk/beyaz/, /renk/gri/, /renk/siyah/
+[ ] 2-3 hafta sonra "Sayfalar" raporunda hata var mı bak
 
-BİLGİ BEKLEYENLER
-[ ] Çalışma saatleri: açılış saati ve kapalı günler (kapanış 20:00)
+3) GOOGLE İŞLETME PROFİLİ
+[ ] İşletme sahibinin Google hesabıyla profili yönet ve doğrulamayı tamamla
+[ ] Web sitesi ekle: https://ozsoygranit.com.tr
+[ ] Çalışma günlerini ve saatlerini gir
+[ ] Kategori ve hizmetleri gir: mutfak tezgahı, banyo tezgahı, granit, kuvars
+[ ] Adres ve telefon siteyle birebir aynı olsun
+[ ] Dükkan ve bitmiş iş fotoğrafları ekle
+[ ] Memnun müşterilere yorum bağlantısını WhatsApp'tan gönder
+
+4) BİLGİ BEKLEYENLER
+[ ] Açılış saati ve kapalı günler (kapanış 20:00); gelince siteye de eklenecek
 [ ] KVKK metni: resmi işletme adı "Özsoy Mermer"den farklıysa düzelt
 
-GÖRSELLER
-[ ] 121 taşın görseli 400 pikselden dar; markalardan büyük görsel iste
-[ ] Kendi işlerimizden fotoğraflar geldikçe siteye ekle (hedef 10-15)
+5) GÖRSELLER
+[ ] Bitmiş, temiz mutfak fotoğrafları (hedef 10-15)
+[ ] 121 taşın görseli 400 pikselden dar; markalardan büyük ve güncel görsel iste
 
-DÜZENLİ
+6) GERÇEK CİHAZDA DENE (yayından sonra)
+[ ] Android ve Windows: açılış animasyonu biraz kaydırınca açılıyor mu
+[ ] Android: taş detayı açıkken geri tuşu yalnızca pencereyi kapatıyor mu
+[ ] Telefon: "Taşı paylaşın" paylaşım menüsünü açıyor mu
+[ ] iPhone / Safari: 3D ada ve dolaplar düzgün mü
+[ ] İletişim formundan deneme mesajı gönder, geldiğini kontrol et
+
+7) DÜZENLİ
 [ ] İşi biten iletişim mesajlarını sil (KVKK metninde böyle yazıyor)
 
-İSTEĞE BAĞLI
+8) İSTEĞE BAĞLI
 [ ] Ziyaretçi ve WhatsApp tıklama ölçümü (eklenirse KVKK metnini güncelle)
 [ ] Panele iş fotoğrafı yükleme bölümü
-[ ] Dolapları Safari'de ve gerçek telefonda dene
