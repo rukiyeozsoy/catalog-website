@@ -1,12 +1,12 @@
 "use client";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { Fragment, useEffect, useRef, useState, type CSSProperties } from "react";
 import type { Tas } from "@/lib/katalog";
 
 const DOLAPLAR = [
   { ad: "Yeşil", renk: "#5f7a63" },
   { ad: "Beyaz", renk: "#e9ebe8" },
   { ad: "Antrasit", renk: "#3a3f41" },
-  { ad: "Meşe", renk: "#b48c5c" },
+  { ad: "Meşe", renk: "#b48c5c", ahsap: true },
 ];
 
 /** Küçük taş görselini aynalayarak dikişsiz tekrar eden bir desene çevirir. */
@@ -37,19 +37,40 @@ function useDesen(src: string) {
 }
 
 const YUZLER = ["on", "arka", "sag", "sol", "ust"] as const;
-type Kutu = { w: number; h: number; d: number; x?: number; y?: number; z?: number; tur: string; ust?: React.ReactNode };
+type Kutu = { w: number; h: number; d: number; x?: number; y?: number; z?: number; tur: string; ust?: React.ReactNode; on?: React.ReactNode };
 
-function Kup({ w, h, d, x = 0, y = 0, z = 0, tur, ust }: Kutu) {
+function Kup({ w, h, d, x = 0, y = 0, z = 0, tur, ust, on }: Kutu) {
   return (
     <div className={"kup kup-" + tur} style={{ "--w": w, "--h": h, "--d": d, "--x": x, "--y": y, "--z": z } as CSSProperties}>
-      {YUZLER.map((f) => <div key={f} className={"yuz yuz-" + f}>{f === "ust" && ust}</div>)}
+      {YUZLER.map((f) => <div key={f} className={"yuz yuz-" + f}>{f === "ust" ? ust : f === "on" && on}</div>)}
     </div>
+  );
+}
+
+/** Gövde, baza ve öne çıkan ayrı kapaklar. Zemin y=45, tezgahın altı y=-41. */
+function Dolaplar({ w, yanPanel }: { w: number; yanPanel: boolean }) {
+  const goz = w / 3, ara = 0.8;
+  return (
+    <>
+      <Kup tur="govde" w={w} h={76} d={82} y={-3} />
+      <Kup tur="baza" w={w} h={10} d={70} y={40} />
+      {[-goz, 0, goz].map((x) => (
+        <Fragment key={x}>
+          <Kup tur="dolap ust-sira" w={goz - ara} h={21} d={2} x={x} y={-29} z={42} on={<span className="kulp-golge" />} />
+          <Kup tur="dolap" w={goz - ara} h={52.7} d={2} x={x} y={8.65} z={42} on={<span className="kulp-golge" />} />
+          <Kup tur="kulp" w={26} h={1.3} d={1.3} x={x} y={-34} z={45.4} />
+          <Kup tur="kulp" w={26} h={1.3} d={1.3} x={x} y={-12.2} z={45.4} />
+          <Kup tur="dolap ust-sira" w={goz - ara} h={74.5} d={2} x={x} y={-2.25} z={-42} />
+        </Fragment>
+      ))}
+      {yanPanel && [-1, 1].map((s) => <Kup key={s} tur="dolap ust-sira" w={2} h={86} d={86} x={s * (w / 2 + 1)} y={2} />)}
+    </>
   );
 }
 
 export function Ada({ tas }: { tas: Tas }) {
   const desen = useDesen(tas.gorsel);
-  const [dolap, setDolap] = useState(DOLAPLAR[0].renk);
+  const [dolap, setDolap] = useState(DOLAPLAR[0]);
   const [selale, setSelale] = useState(true);
   const [aci, setAci] = useState(-32);
   const dokunuldu = useRef(false);
@@ -112,9 +133,9 @@ export function Ada({ tas }: { tas: Tas }) {
         onPointerUp={() => { surukle.current = null; }}
         onPointerCancel={() => { surukle.current = null; }}
       >
-        <div className="ada" style={{ "--aci": `${aci}deg`, "--tas": desen, "--dolap": dolap } as CSSProperties}>
+        <div className={dolap.ahsap ? "ada ahsap" : "ada"} style={{ "--aci": `${aci}deg`, "--tas": desen, "--dolap": dolap.renk } as CSSProperties}>
           <div className="ada-golge" />
-          <Kup tur="dolap" w={selale ? 224 : 226} h={84} d={86} y={3} />
+          <Dolaplar w={selale ? 229 : 226} yanPanel={!selale} />
           {selale && <><Kup tur="tas" w={5} h={86} d={100} x={-117.5} y={2} /><Kup tur="tas" w={5} h={86} d={100} x={117.5} y={2} /></>}
           <Kup tur="tas" w={240} h={5} d={100} y={-43.5} ust={<span className="eviye" />} />
           <Kup tur="metal" w={2.6} h={30} d={2.6} x={52} y={-61} z={-33} />
@@ -130,7 +151,7 @@ export function Ada({ tas }: { tas: Tas }) {
         <fieldset>
           <legend>Dolap</legend>
           {DOLAPLAR.map((d) => (
-            <button type="button" key={d.ad} className="dolap-renk" style={{ background: d.renk }} aria-label={d.ad} aria-pressed={dolap === d.renk} title={d.ad} onClick={() => setDolap(d.renk)} />
+            <button type="button" key={d.ad} className="dolap-renk" style={{ background: d.renk }} aria-label={d.ad} aria-pressed={dolap === d} title={d.ad} onClick={() => setDolap(d)} />
           ))}
         </fieldset>
         <label className="onay"><input type="checkbox" checked={selale} onChange={(e) => setSelale(e.target.checked)} /> Yan paneller de taş</label>

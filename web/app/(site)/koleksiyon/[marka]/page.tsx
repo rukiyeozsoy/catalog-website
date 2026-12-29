@@ -2,7 +2,8 @@ import { sayfaMeta } from "@/lib/meta";
 import type { Metadata } from "next";
 import { Koleksiyon } from "@/components/koleksiyon";
 import { JsonLd, kirinti } from "@/components/jsonld";
-import { baslangic, SITE } from "@/lib/katalog";
+import { baslangic } from "@/lib/katalog";
+import { tasListesi } from "@/lib/renk";
 
 type P = { params: Promise<{ marka: string }> };
 export const dynamicParams = false;
@@ -22,7 +23,7 @@ export default async function Sayfa({ params }: P) {
     <>
       <JsonLd veri={{ "@graph": [
         kirinti([["Taşlar", "/koleksiyon/"], [m.ad, `/koleksiyon/${marka}/`]]),
-        { "@type": "ItemList", name: `${m.ad} tezgah renkleri`, numberOfItems: taslar.length, itemListElement: taslar.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.ad, url: `${SITE}/tas/${t.id}/` })) },
+        tasListesi(`${m.ad} tezgah renkleri`, taslar),
       ] }} />
       <Koleksiyon marka={marka} />
     </>

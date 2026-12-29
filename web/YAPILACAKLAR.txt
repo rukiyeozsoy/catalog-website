@@ -2,7 +2,7 @@
 Son güncelleme: 29.12.2026
 
 1) YAYIN
-[ ] Bekleyen kod değişikliklerini commit'le ve pushla
+[x] Bekleyen kod değişikliklerini commit'le ve pushla
 [ ] web klasöründe npm run paket çalıştır
     (dist klasöründeki yerel panel verilerini siler)
 [ ] dist/ozsoy-site.zip dosyasını Plesk'te eskisinin üstüne çıkar, httpdocs'u boşaltma
@@ -19,14 +19,15 @@ Son güncelleme: 29.12.2026
 3) GOOGLE İŞLETME PROFİLİ
 [ ] İşletme sahibinin Google hesabıyla profili yönet ve doğrulamayı tamamla
 [ ] Web sitesi ekle: https://ozsoygranit.com.tr
-[ ] Çalışma günlerini ve saatlerini gir
+[ ] Çalışma saatlerini gir (Google'da kapanış 20:00 görünüyor, düzelt):
+    Pazartesi-Cuma 08:00-19:00, Cumartesi 08:00-16:00, Pazar kapalı
 [ ] Kategori ve hizmetleri gir: mutfak tezgahı, banyo tezgahı, granit, kuvars
 [ ] Adres ve telefon siteyle birebir aynı olsun
 [ ] Dükkan ve bitmiş iş fotoğrafları ekle
 [ ] Memnun müşterilere yorum bağlantısını WhatsApp'tan gönder
 
 4) BİLGİ BEKLEYENLER
-[ ] Açılış saati ve kapalı günler (kapanış 20:00); gelince siteye de eklenecek
+[x] Çalışma saatleri geldi, siteye eklendi (29.12.2026)
 [ ] KVKK metni: resmi işletme adı "Özsoy Mermer"den farklıysa düzelt
 
 5) GÖRSELLER

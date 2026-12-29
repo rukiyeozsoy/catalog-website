@@ -1,7 +1,9 @@
 "use client";
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { telHref, whatsapp } from "@/lib/katalog";
 import { api } from "@/lib/api";
+import { SAATLER } from "@/lib/isletme";
 import { useKatalog } from "./veri";
 
 export function Iletisim() {
@@ -35,6 +37,7 @@ export function Iletisim() {
           <dt>Telefon</dt><dd><a href={telHref(a.telefon)}>{a.telefon}</a></dd>
           <dt>E-posta</dt><dd><a href={`mailto:${a.eposta}`}>{a.eposta}</a></dd>
           <dt>Adres</dt><dd>{a.adres}<br /><a target="_blank" rel="noopener" href={`https://www.google.com/maps/dir/?api=1&destination=${harita}`}>Yol tarifi alın</a></dd>
+          <dt>Çalışma saatleri</dt><dd>{SAATLER.map((s) => <div key={s.gun}>{s.gun}: {s.saat}</div>)}</dd>
         </dl>
       </div>
       {durum === "tamam" ? (
@@ -46,6 +49,7 @@ export function Iletisim() {
           <label>Telefon veya e-posta<input name="iletisim" required maxLength={120} /></label>
           <label>Mesajınız<textarea name="mesaj" required maxLength={2000} rows={5} /></label>
           <label className="tuzak" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
+          <p className="kvkk-not">Bilgilerinizi yalnızca size dönmek için kullanırız. <Link href="/kvkk/">KVKK aydınlatma metni</Link></p>
           {hata && <p className="hata" role="alert">{hata} <a target="_blank" rel="noopener" href={whatsapp(a.telefon, yedek)}>Mesajı WhatsApp’tan gönderin</a></p>}
           <button className="dugme dugme-sari" disabled={durum === "gidiyor"}>{durum === "gidiyor" ? "Gönderiliyor" : "Mesajı gönderin"}</button>
         </form>

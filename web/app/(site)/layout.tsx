@@ -1,4 +1,4 @@
-import { Alt, Ust } from "@/components/kabuk";
+import { Alt, HizliIletisim, Ust } from "@/components/kabuk";
 import { KatalogSaglayici } from "@/components/veri";
 
 export default function SiteDuzeni({ children }: { children: React.ReactNode }) {
@@ -8,6 +8,7 @@ export default function SiteDuzeni({ children }: { children: React.ReactNode }) 
       <Ust />
       <main id="icerik">{children}</main>
       <Alt />
+      <HizliIletisim />
     </KatalogSaglayici>
   );
 }

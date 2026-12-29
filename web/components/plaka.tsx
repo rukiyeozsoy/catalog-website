@@ -17,10 +17,9 @@ export function Plaka() {
     let bekle = 0, x = 0, y = 0;
     const guncelle = () => {
       bekle = 0;
-      const yol = el.offsetHeight - innerHeight;
-      const p = yol > 0 ? Math.min(1, Math.max(0, scrollY / yol)) : 0;
-      el.style.setProperty("--p", p.toFixed(4));
-      el.toggleAttribute("data-acildi", p > 0.35);
+      // Biraz kaydırınca kendiliğinden açılır, en üste dönünce kapanır. Aradaki boşluk titremeyi önler.
+      if (scrollY > 24) el.setAttribute("data-acildi", "");
+      else if (scrollY < 4) el.removeAttribute("data-acildi");
       if (x || y) { el.style.setProperty("--fx", `${x}px`); el.style.setProperty("--fy", `${y}px`); }
     };
     const iste = () => { bekle ||= requestAnimationFrame(guncelle); };

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: { default: "Mutfak tezgahı, granit ve kuvars | Özsoy Mermer Sultanbeyli", template: "%s | Özsoy Mermer" },
   description:
     "Belenco, Çimstone, Coante, Calisco ve granit tezgah modelleri. Taşı 3D mutfak adasında deneyin, WhatsApp’tan fiyat alın.",
-  openGraph: { type: "website", locale: "tr_TR", siteName: "Özsoy Mermer", images: ["/isler/is-2.webp"] },
+  openGraph: { type: "website", locale: "tr_TR", siteName: "Özsoy Mermer", images: ["/isler/paylasim.jpg"] },
 };
 export const viewport: Viewport = { themeColor: "#17251e" };
 
