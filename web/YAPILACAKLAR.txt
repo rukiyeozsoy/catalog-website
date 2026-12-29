@@ -1,0 +1,29 @@
+ÖZSOY MERMER WEB SİTESİ - YAPILACAKLAR
+Son güncelleme: 29.12.2026
+
+YAYIN
+[ ] npm run paket çalıştır, zip'i Plesk'te eskisinin üstüne çıkar
+    (dist klasöründeki yerel panel verilerini siler)
+[ ] Plesk: http adresini https'e yönlendir
+[ ] Plesk: www adresini ozsoygranit.com.tr'ye yönlendir
+
+GOOGLE
+[ ] Search Console'a siteyi ekle, https://ozsoygranit.com.tr/sitemap.xml gönder
+[ ] Google İşletme Profili bilgilerini tamamla: web sitesi, çalışma saatleri, fotoğraflar
+[ ] Memnun müşterilerden Google yorumu iste
+
+BİLGİ BEKLEYENLER
+[ ] Çalışma saatleri: açılış saati ve kapalı günler (kapanış 20:00)
+[ ] KVKK metni: resmi işletme adı "Özsoy Mermer"den farklıysa düzelt
+
+GÖRSELLER
+[ ] 121 taşın görseli 400 pikselden dar; markalardan büyük görsel iste
+[ ] Kendi işlerimizden fotoğraflar geldikçe siteye ekle (hedef 10-15)
+
+DÜZENLİ
+[ ] İşi biten iletişim mesajlarını sil (KVKK metninde böyle yazıyor)
+
+İSTEĞE BAĞLI
+[ ] Ziyaretçi ve WhatsApp tıklama ölçümü (eklenirse KVKK metnini güncelle)
+[ ] Panele iş fotoğrafı yükleme bölümü
+[ ] Dolapları Safari'de ve gerçek telefonda dene
