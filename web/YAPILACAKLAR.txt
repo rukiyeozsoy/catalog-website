@@ -1,19 +1,28 @@
 ÖZSOY MERMER WEB SİTESİ - YAPILACAKLAR
 Son güncelleme: 29.12.2026
 
+0) SIRADAKİ İŞ: İŞLETME ADI "ÖZSOY GRANİT" OLACAK (30.12.2026)
+Haritada "Özsoy Granit Polyester", sitede "Özsoy Mermer" yazıyor. İkisi aynı olmalı.
+[ ] Karar: sitedeki ad da "Özsoy Granit" olsun mu? KVKK metni için resmi işletme adı ne?
+[ ] Onaylanırsa sitede adı değiştir (Instagram hesabı ozsoymermer kalır),
+    npm run paket çalıştır, zip'i Plesk'te eskisinin üstüne çıkar, httpdocs'u boşaltma
+[ ] business.google.com > Profili düzenle > İşletme adı: Özsoy Granit
+    (tabeladaki adla aynı olmalı, tabela fotoğrafını da ekle)
+
 1) YAYIN
 [x] Bekleyen kod değişikliklerini commit'le ve pushla
-[ ] web klasöründe npm run paket çalıştır
+[x] web klasöründe npm run paket çalıştır
     (dist klasöründeki yerel panel verilerini siler)
-[ ] dist/ozsoy-site.zip dosyasını Plesk'te eskisinin üstüne çıkar, httpdocs'u boşaltma
-[ ] Plesk: http adresini https'e yönlendir
-[ ] Plesk: www adresini ozsoygranit.com.tr'ye yönlendir
+[x] dist/ozsoy-site.zip dosyasını Plesk'te eskisinin üstüne çıkar, httpdocs'u boşaltma
+[x] Plesk: http adresini https'e yönlendir
+[x] Plesk: www adresini ozsoygranit.com.tr'ye yönlendir
 
 2) GOOGLE SEARCH CONSOLE (yayından sonra)
-[ ] search.google.com/search-console adresinde ozsoygranit.com.tr'yi ekle ve doğrula
-[ ] Site haritasını gönder: https://ozsoygranit.com.tr/sitemap.xml
-[ ] URL denetimi ile dizine eklenmesini iste:
+[x] search.google.com/search-console adresinde ozsoygranit.com.tr'yi ekle ve doğrula
+[x] Site haritasını gönder: https://ozsoygranit.com.tr/sitemap.xml
+[x] URL denetimi ile dizine eklenmesini iste:
     ana sayfa, /koleksiyon/, /renk/beyaz/, /renk/gri/, /renk/siyah/
+[ ] Site haritası "Başarılı" görünüyor mu bak ("Getirilemedi" ise birkaç gün bekle)
 [ ] 2-3 hafta sonra "Sayfalar" raporunda hata var mı bak
 
 3) GOOGLE İŞLETME PROFİLİ
@@ -39,7 +48,7 @@ Son güncelleme: 29.12.2026
 [ ] Android: taş detayı açıkken geri tuşu yalnızca pencereyi kapatıyor mu
 [ ] Telefon: "Taşı paylaşın" paylaşım menüsünü açıyor mu
 [ ] iPhone / Safari: 3D ada ve dolaplar düzgün mü
-[ ] İletişim formundan deneme mesajı gönder, geldiğini kontrol et
+[x] İletişim formundan deneme mesajı gönder, geldiğini kontrol et
 
 7) DÜZENLİ
 [ ] İşi biten iletişim mesajlarını sil (KVKK metninde böyle yazıyor)
