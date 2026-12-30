@@ -3,7 +3,9 @@ Son güncelleme: 30.12.2026
 
 0) SIRADAKİ İŞ: İŞLETME ADI "ÖZSOY GRANİT" OLACAK (30.12.2026)
 Haritada "Özsoy Granit Polyester", sitede "Özsoy Mermer" yazıyor. İkisi aynı olmalı.
-[ ] Karar: sitedeki ad da "Özsoy Granit" olsun mu? KVKK metni için resmi işletme adı ne?
+[ ] Tabelada tam olarak ne yazıyor? (Google ve sitedeki ad tabelayla aynı olmalı)
+[ ] Vergi levhasındaki resmi unvan ne? (KVKK metni için)
+[ ] Karar: sitedeki ad da "Özsoy Granit" olsun mu?
 [ ] Onaylanırsa sitede adı değiştir (Instagram hesabı ozsoymermer kalır),
     npm run paket çalıştır, zip'i Plesk'te eskisinin üstüne çıkar, httpdocs'u boşaltma
 [ ] business.google.com > Profili düzenle > İşletme adı: Özsoy Granit
@@ -28,6 +30,7 @@ Haritada "Özsoy Granit Polyester", sitede "Özsoy Mermer" yazıyor. İkisi ayn�
 [ ] 2-3 hafta sonra "Sayfalar" raporunda hata var mı bak
 
 3) GOOGLE İŞLETME PROFİLİ
+[ ] Aşağıdakilerden yapılmış olanları işaretle
 [ ] İşletme sahibinin Google hesabıyla profili yönet ve doğrulamayı tamamla
 [ ] Web sitesi ekle: https://ozsoygranit.com.tr
 [ ] Çalışma saatlerini gir (Google'da kapanış 20:00 görünüyor, düzelt):
