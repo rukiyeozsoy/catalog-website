@@ -1,5 +1,5 @@
 ÖZSOY MERMER WEB SİTESİ - YAPILACAKLAR
-Son güncelleme: 29.12.2026
+Son güncelleme: 30.12.2026
 
 0) SIRADAKİ İŞ: İŞLETME ADI "ÖZSOY GRANİT" OLACAK (30.12.2026)
 Haritada "Özsoy Granit Polyester", sitede "Özsoy Mermer" yazıyor. İkisi aynı olmalı.
@@ -16,6 +16,8 @@ Haritada "Özsoy Granit Polyester", sitede "Özsoy Mermer" yazıyor. İkisi ayn�
 [x] dist/ozsoy-site.zip dosyasını Plesk'te eskisinin üstüne çıkar, httpdocs'u boşaltma
 [x] Plesk: http adresini https'e yönlendir
 [x] Plesk: www adresini ozsoygranit.com.tr'ye yönlendir
+[x] Canlı site kontrol edildi (30.12.2026): 181 sayfa açılıyor, yönlendirmeler ve
+    panel sunucusu çalışıyor, bilgisayardaki Chrome testlerinde hata yok
 
 2) GOOGLE SEARCH CONSOLE (yayından sonra)
 [x] search.google.com/search-console adresinde ozsoygranit.com.tr'yi ekle ve doğrula
